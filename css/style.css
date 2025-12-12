@@ -1,0 +1,423 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* top-bar */
+.top-bar {
+    background-color: #674338;
+    /* Brown background */
+    /* padding-top: 15px;
+    padding-bottom: 15px;
+    gap: 10px; */
+}
+
+.top-bar span {
+    font-family: "DM Sans", sans-serif;
+    color: #FFFFFF;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+/* navbar */
+.navBar {
+    background-color: #EAE9E4;
+    /* padding-top: 15px;
+    padding-bottom: 15px;
+    padding-left: 120px;
+    padding-right: 120px; */
+}
+
+.navbar-expand-lg .navbar-nav .nav-link {
+    font-family: "DM Sans", sans-serif;
+    color: black;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.vr {
+    height: 32.5px;
+    border-right: 0.5px solid #C2AC93;
+}
+
+
+/* Banner */
+.small-heading {
+    color: white;
+    font-family: "DM Sans", sans-serif;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 3%;
+}
+
+.hero-title {
+    font-family: "DM Sans", sans-serif;
+    font-weight: 400;
+    font-size: 48px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.btn {
+    color: #644135;
+    font-family: "DM Sans", sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 3%;
+    border-radius: 0%;
+}
+/* about us */
+.about-left-img {
+    width:100%;
+    height: 500px;
+    object-fit: cover;
+    background: #111;
+} 
+.about-right-img {
+    width: 793px; 
+    height: 724px;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+} 
+.about-heading{
+    color:rgba(100, 65, 53, 1);
+    font-weight:500; 
+    font-size: 48px;
+    line-height: 100%; 
+    letter-spacing: 0;
+} 
+.about-overline{
+    color:#000; 
+    font-family: "DM Sans", sans-serif; 
+    font-weight:500; 
+    font-size: 20px;
+    line-height: 100%; 
+    letter-spacing: 3%;
+}
+.about-text{
+    color:#000; 
+    font-family: "DM Sans", sans-serif; 
+    font-weight:400; 
+    font-size: 18px;
+    line-height: 100%; 
+    letter-spacing: -1%;
+}
+.ab_bt{
+    background-color: #644135;
+    color: white;
+    font-family: "DM Sans", sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 3%;
+    border-radius: 0%;
+}
+/* catagory */
+.category-section {
+    background: #FFFFFF;
+}
+
+/* .category-card img {
+    width: 100px;
+    height: 100px
+} */
+.category-card {
+    background: #644135;
+    width: 210px;
+    height: 210px;
+}
+
+.category-title {
+    color: #000000;
+    font-family: "DM Sans", sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.category-subtitle {
+    color: #000000;
+    font-family: "DM Sans", sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 3%;
+}
+
+.category-heading {
+    color: #644135;
+    font-family: "DM Sans", sans-serif;
+    font-weight: 500;
+    font-size: 48px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+/* new arrivals */
+.arrival-subtitle {
+    color: #000000;
+    font-family: "DM Sans", sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 3%;
+}
+
+.arrival-title {
+    color: #644135;
+    font-family: "DM Sans", sans-serif;
+    font-weight: 500;
+    font-size: 48px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.product-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.product-name {
+    color: #631015;
+    font-family: "DM Sans", sans-serif;
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 28px;
+    letter-spacing: 0%;
+}
+
+.product-price {
+    color: #000000;
+    font-family: "DM Sans", sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 28px;
+    letter-spacing: 0%;
+}
+
+/* product section */
+.you-may-also-like .small-heading {
+    color: #000000;
+    font-family: "DM Sans", sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 100px;
+    letter-spacing: 3%;
+}
+
+.you-may-also-like .section-title {
+    color: #644135;
+    font-family: "DM Sans", sans-serif;
+    font-weight: 500;
+    font-size: 48px;
+    line-height: 100px;
+    letter-spacing: 0%;
+}
+
+.product-title {
+    color: #000000;
+    font-family: "DM Sans", sans-serif;
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 28px;
+    letter-spacing: 0%;
+}
+
+.product-price {
+    color: #000000;
+    font-family: "DM Sans", sans-serif;
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 28px;
+    letter-spacing: 0%;
+}
+
+/*sell*/
+/* .sell-section {
+  background: #644135; 
+} */
+.bg_sell {
+    background-color: rgba(100, 65, 53, 1);
+
+}
+
+.bg_deal {
+    color: rgba(194, 172, 147, 1);
+    font-family: "DM Sans", sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 3%;
+}
+
+.bg_deal1 {
+    color: rgba(255, 255, 255, 1);
+    font-family: "DM Sans", sans-serif;
+    font-weight: 500;
+    font-size: 48px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+.bg_deal2 {
+    color: rgba(255, 255, 255, 1);
+    font-family: "DM Sans", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: -1%;
+}
+
+.bg_disc {
+    color: #000;
+    background-color: rgba(234, 233, 228, 1);
+
+}
+    /* testimonial */
+    .overline{
+        color: #000; 
+        font-family: "DM Sans", sans-serif;
+        font-weight:500; 
+        font-size: 20px;
+        line-height: 100%; 
+        letter-spacing: 3%;
+        text-transform: uppercase;
+    }
+  /* .bg_review{
+        color: #000; 
+        font-family: "DM Sans", sans-serif;
+        font-weight:500; 
+        font-size: 20px;
+        line-height: 100%; 
+        letter-spacing: 3%;
+    } */
+.section-title{
+    color:rgba(100, 65, 53, 1); 
+    font-weight:500; 
+    font-size: 48px;
+    line-height: 100%; 
+    letter-spacing: 0;
+     text-transform: uppercase;
+} 
+ .star{
+        color:yellow;
+ } 
+ .testimonial-text{
+    color:#000;
+    font-family:"DM Sans" sans-serif;
+    font-weight: 400;
+    font-size:18px ;
+    line-height:28px;
+    letter-spacing: -1%;
+
+  }
+  .name{
+    color: #000000;
+    font-family:"DM Sans" sans-serif;
+    font-weight: 500;
+    font-size:20px ;
+    line-height:28px;
+    letter-spacing: 0%
+  }
+  .small{
+    color: #000000;
+    font-family:"DM Sans" sans-serif;
+    font-weight: 400;
+    font-size:18px ;
+    line-height:28px;
+    letter-spacing: -1%
+  }
+  /* footer */
+  .footer-section {
+    background: #573629;
+    color: #e8d5c2;
+}
+
+
+.footer-heading {
+     color: #C2AC93;
+    font-family:"DM Sans" sans-serif;
+    font-weight: 500;
+    font-size:20px ;
+    line-height:28px;
+    letter-spacing: 0%
+}
+
+.footer-link {
+    color: #FFFFFF;
+    font-family:"DM Sans" sans-serif;
+    font-weight: 400;
+    font-size:18px ;
+    line-height:28px;
+    letter-spacing: -1%
+}
+
+
+.join-box {
+    background: #0000004D;
+}
+
+.join-heading {
+    color: #FFFFFF;
+    font-family:"DM Sans" sans-serif;
+    font-weight: 500;
+    font-size:48px ;
+    line-height:100%;
+    letter-spacing: 0%
+}
+
+.email-box {
+    border-bottom: 1px solid #c8a892;
+    /* padding-bottom: 8px; */
+}
+
+.email-input {
+    width: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #ffffff;
+    font-family:"DM Sans" sans-serif;
+    font-weight: 400;
+    font-size:18px ;
+    line-height:28px;
+    letter-spacing: -1%
+}
+
+.email-input::placeholder {
+    color: #ffffff;
+}
+
+.send-icon i {
+    color: #ffffff;
+    cursor: pointer;
+}
+
+.footer-bottom {
+    color: #ffffff;
+    font-family:"DM Sans" sans-serif;
+    font-weight: 400;
+    font-size:20px ;
+    line-height:30px;
+    letter-spacing: -3%
+}
+
+.footer-bottom-links a {
+    text-decoration: none;
+    color: #ffffff;
+    font-family:"DM Sans" sans-serif;
+    font-weight: 400;
+    font-size:20px ;
+    line-height:30px;
+    letter-spacing: -3%
+}

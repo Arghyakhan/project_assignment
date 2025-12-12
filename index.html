@@ -1,0 +1,545 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Furniture Store</title>
+    <!-- <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <!-- topbar -->
+    <section class="top-bar py-3">
+        <div class="container text-center">
+            <span class="text-white">FALL FOR IT.</span>
+            <span class="text-white text-decoration-underline ms-1">
+                SHOP THE NEW FALL COLLECTION
+            </span>
+        </div>
+        
+    </section>
+    <!-- navbar -->
+    <section class="navBar">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg py-3">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="#"><img class="img-fluid" src="./images/logo.png" alt="logo"></a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link " href="#">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">NEW!</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">HOME DECOR</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">DINING & ENTERTAINMENT</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">BED & BATH</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">SALE</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">INSPIRATION</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">OUR STORY</a>
+                            </li>
+                        </ul>
+
+                        <div class="d-flex align-items-center gap-3">
+
+                            <!-- Bag Icon -->
+                            <i class="bi bi-bag fs-5"></i>
+
+                            <!-- Divider -->
+                            <div class="vr"></div>
+
+                            <!-- Wishlist Icon -->
+                            <i class="bi bi-heart fs-5"></i>
+
+                            <!-- Divider -->
+                            <div class="vr"></div>
+
+                            <!-- User Icon -->
+                            <i class="bi bi-person fs-5"></i>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </div>
+
+
+    </section>
+    <!-- hero section -->
+    <section class="banner">
+        <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="./images/banner.jpg" class="d-block w-100" alt="banner">
+      <div class="carousel-caption d-flex flex-column justify-content-center align-items-center" 
+                 style="top:50%; transform:translateY(-50%);">
+
+                <h5 class="text-white small-heading mt-5">
+                    LAYER IN THE SEASON
+                </h5>
+
+                <h1 class="text-white hero-title mt-5">
+                    SHEA'S FALL BEDDING <br> FAVORITES
+                </h1>
+
+                <a href="#" class="btn btn-light btn-sm mb-2 px-2 py-2">
+                    SHOP NOW
+                </a>
+
+            </div>
+    </div>
+  </div>
+</div>
+        
+    </section>
+    <!-- About us -->
+    <section class="about-section py-5">
+      <div class="container">
+        <div class="row g-5 align-items-start">
+
+          
+          <div class="col-12 col-md-5">
+            <img src="./images/aboutus1.png" class="about-left-img mb-3 image-fluid" alt="About1 Image">
+
+            <p class="about-text">
+              We focus on thoughtful, long-lasting design — combining traditional craftsmanship with modern,
+              sustainable materials to create pieces that last.
+            </p>
+
+            <a href="#" class="btn about-btn ab_bt">SHOP NOW</a>
+          </div>
+
+          <!-- RIGHT COLUMN -->
+          <div class="col-12 col-md-7">
+            <div class="about-overline  ms-5">ABOUT US</div>
+            <h2 class="about-heading  ms-5">CRAFTSMANSHIP & <br>SUSTAINABILITY</h2>
+
+            <img src="./images/aboutus2.png" class="about-right-img mt-3 image-fluid" alt="about Image">
+          </div>
+
+        </div>
+      </div>
+    </section>
+<!-- catagorise -->
+<section class="py-5 text-center">
+    <h5 class="mb-2 category-title">CATEGORIES</h5>
+    <h2 class="mb-5 category-heading">
+        SHOP BY CATEGORIES
+    </h2>
+
+    <div class="container">
+        <div class="row justify-content-center">
+
+            <!-- Card 1 -->
+            <div class="col-6 col-md-3 col-lg-2">
+                <div class="card border-0 p-4 category-card">
+                    <img src="./images/catagories/sofa.png" class="mx-auto" width="80" alt="sofa">
+                </div>
+                <h5 class="mt-3 category-subtitle">SOFA</h5>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-6 col-md-3 col-lg-2">
+                <div class="card border-0 p-4 category-card">
+                    <img src="./images/catagories/chair.png" class="mx-auto" width="80" alt="chair">
+                </div>
+                <h5 class="mt-3 category-subtitle">CHAIR</h5>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col-6 col-md-3 col-lg-2">
+                <div class="card border-0 p-4 category-card">
+                    <img src="./images/catagories/dining_table.png" class="mx-auto" width="80" alt="dining_table">
+                </div>
+                <h5 class="mt-3 category-subtitle">DINING TABLE</h5>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="col-6 col-md-3 col-lg-2">
+                <div class="card border-0 p-4 category-card">
+                    <img src="./images/catagories/lights.png" class="mx-auto" width="80" alt="light">
+                </div>
+                <h5 class="mt-3 category-subtitle">LIGHTS</h5>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="col-6 col-md-3 col-lg-2">
+                <div class="card border-0 p-4 category-card">
+                    <img src="./images/catagories/bed.png" class="mx-auto" width="80" alt="bed">
+                </div>
+                <h5 class="mt-3 category-subtitle">BEDS</h5>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="col-6 col-md-3 col-lg-2">
+                <div class="card border-0 p-4 category-card">
+                    <img src="./images/catagories/tea_table.png" class="mx-auto" width="80" alt="tea_table">
+                </div>
+                <h5 class="mt-3 category-subtitle">TEA TABLES</h5>
+            </div>
+
+            <!-- Card 7 -->
+            <div class="col-6 col-md-3 col-lg-2">
+                <div class="card border-0 p-4 category-card">
+                    <img src="./images/catagories/decor.png" class="mx-auto" width="80" alt="decor">
+                </div>
+                <h5 class="mt-3 category-subtitle">DECOR</h5>
+            </div>
+
+        </div>
+    </div>
+</section>
+<!-- new arrivals -->
+    <section class="py-5 new-arrivals-section">
+    <div class="container text-center mb-5">
+        <p class="arrival-subtitle">NEW ARRIVALS</p>
+        <h2 class="arrival-title">LET'S LOOK AT SOME FRESH COLLECTIONS</h2>
+    </div>
+
+    <!-- <div class="container"> -->
+        <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+
+                <!-- Slide 1 -->
+                <div class="swiper-slide">
+                    <div class="product-card text-center">
+                        <img src="./images/new arrivals/wooden chair.jpg" class="img-fluid" alt="wooden_chair">
+                        <h5 class="product-name">WOODEN CHAIR</h5>
+                        <p class="product-price">$56.00</p>
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="swiper-slide">
+                    <div class="product-card text-center">
+                        <img src="./images/new arrivals/ceramics.jpg" class="img-fluid" alt="ceramics">
+                        <h5 class="product-name">CERAMICS</h5>
+                        <p class="product-price">$56.00</p>
+                    </div>
+                </div>
+
+                <!-- Slide 3 -->
+                <div class="swiper-slide">
+                    <div class="product-card text-center">
+                        <img src="./images/new arrivals/home light.jpg" class="img-fluid" alt="home_light">
+                        <h5 class="product-name">HOME LIGHT</h5>
+                        <p class="product-price">$56.00</p>
+                    </div>
+                </div>
+
+                <!-- Slide 4 -->
+                <div class="swiper-slide">
+                    <div class="product-card text-center">
+                        <img src="./images/new arrivals/sofa bed.jpg" class="img-fluid" alt="sofa_bed">
+                        <h5 class="product-name">SOFA BED</h5>
+                        <p class="product-price">$56.00</p>
+                    </div>
+                </div>
+
+                <!-- Slide 5 -->
+                <div class="swiper-slide">
+                    <div class="product-card text-center">
+                        <img src="./images/new arrivals/wooden_Table.jpg" class="img-fluid" alt="table">
+                        <h5 class="product-name">WOODEN TABLE</h5>
+                        <p class="product-price">$56.00</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Navigation Buttons -->
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+
+            <!-- Pagination (optional) -->
+            <div class="swiper-pagination"></div>
+        </div>
+    <!-- </div> -->
+</section>
+<!-- products -->
+<section class="you-may-also-like">
+  <div class="container">
+
+    <p class="text-center mb-2 small-heading">PRODUCTS</p>
+    <h2 class="text-center mb-5 section-title">YOU MAY ALSO LIKE</h2>
+
+    <div class="row">
+
+      <!-- Card 1 -->
+      <div class="col-md-3">
+        <div class="card border-0">
+          <img src="./images/products/bed.png" class="card-img-top" alt="Bed">
+        </div>
+        <h5 class="product-title text-center mt-3">BED</h5>
+        <p class="product-price text-center">$220</p>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-md-3">
+        <div class="card border-0">
+          <img src="./images/products/vase.png" class="card-img-top" alt="Vase">
+        </div>
+        <h5 class="product-title text-center mt-3">VASE</h5>
+        <p class="product-price text-center">$110</p>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-md-3">
+        <div class="card border-0">
+          <img src="./images/products/elegant_armchair.png" class="card-img-top" alt="Elegant Armchair">
+        </div>
+        <h5 class="product-title text-center mt-3">ELEGANT ARMCHAIR</h5>
+        <p class="product-price text-center">$220</p>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="col-md-3">
+        <div class="card border-0">
+          <img src="./images/products/mirror.png" class="card-img-top" alt="Mirror">
+        </div>
+        <h5 class="product-title text-center mt-3">MIRROR</h5>
+        <p class="product-price text-center">$220</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+    <!--sell-->
+    <section class="sell-section py-5">
+      
+        <div class="card mb-3 bg_sell">
+          <div class="row g-0 justify-content-center">
+            <div class="col-md-4">
+              <img src="./images/products/ex_products.png" class="img-fluid rounded-start" alt="ex_products">
+            </div>
+            <div class="col-md-8">
+              <div class="card-body">
+                <h5 class="card-title bg_deal ms-5 mt-5">DEALS TODAY</h5>
+                <h1 class="card-heading bg_deal1 ms-5 mt-3">END OF REASON SALE<br>UPTO 50% OFF</h1>
+
+                <p class="card-text bg_deal2 ms-5 mt-3">Lorem ipsum dolor sit amet consectetur. Diam porttitor<br>faucibus consectetur
+                  nisi sed faucibus pellentesque nulla<br>sagittis. Placerat enim velit ut.</p>
+                <a href="#" class="btn about-btn bg_disc ms-5 mt-3">EXPLORE PRODUCTS</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      
+    </section>
+
+    <!--testimonial-->
+    <section class="testimonials-section py-5">
+      <div class="container">
+
+        <!-- Header -->
+        <div class="text-center mb-5">
+          <div class="overline">Testimonials</div>
+          <h1 class="section-title">Voices From Our Customers</h1>
+        </div>
+
+        <!-- Testimonials row -->
+        <div class="row align-items-start">
+
+          <!-- Left testimonial (lighter) -->
+          <div class="col-12 col-md-4">
+            <div class="card testimonial-card muted-card h-100">
+              <div class="card-body d-flex flex-column justify-content-between">
+                <p class="testimonial-text small">
+                  “Lorem ipsum dolor sit amet consectetur. Tincidunt lorem porttitor erat tincidunt suspendisse. Mauris
+                  fringilla tellus vitae elementum lorem.”
+                </p>
+
+                <div class="d-flex justify-content-between align-items-center mt-3">
+                  <div class="stars text-muted">
+                    <span class="star">★ ★ ★ ★ ★</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Center (featured) testimonial -->
+          <div class="col-12 col-md-4">
+            <div class="card testimonial-card featured-card h-100">
+              <div class="card-body d-flex flex-column">
+
+                <p class="testimonial-text featured-quote">
+                  “Lorem ipsum dolor sit amet consectetur. Tincidunt lorem porttitor erat tincidunt suspendisse. Mauris
+                  fringilla tellus vitae elementum lorem.”
+                </p>
+
+                <div class="d-flex align-items-center justify-content-between mt-4">
+                  <div class="d-flex align-items-center">
+                    <img src="./images/dp1.png" alt="dp1" class="review me-3 image-fluid">
+                    <div>
+                      <div class="name">Max Collins</div>
+                      <div class="small text-muted">Indonesia</div>
+                    </div>
+                  </div>
+
+                  <div class="stars featured-stars">
+                    <!-- using text stars for simplicity -->
+                    <span class="star">★ ★ ★ ★ ★</span>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+          <!-- Right testimonial (lighter) -->
+          <div class="col-12 col-md-4">
+            <div class="card testimonial-card muted-card h-100">
+              <div class="card-body d-flex flex-column justify-content-between">
+                <p class="testimonial-text small">
+                  “Lorem ipsum dolor sit amet consectetur. Tincidunt lorem porttitor erat tincidunt suspendisse. Mauris
+                  fringilla tellus vitae elementum lorem.”
+                </p>
+
+                <div class="d-flex align-items-center mt-3">
+                  <img src="./images/dp2.png" alt="dp2" class="review1 me-3 image-fluid">
+                  <div>
+                    <div class="name">Max Collins</div>
+                    <div class="small text-muted">Indonesia</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div><!-- /.row -->
+
+      </div><!-- /.container -->
+    </section>
+    <!-- footer -->
+    <section class="footer-section py-5">
+  <div class="container">
+
+    <!-- Top Logo -->
+    <div class="row justify-content-center mb-4">
+      <div class="col-auto">
+        <img src="./images/logo.png" alt="logo">
+      </div>
+    </div>
+
+    <!-- Useful Links + Plant + Social -->
+    <div class="row align-items-start text-center text-md-start">
+
+      <!-- Useful Links -->
+      <div class="col-md-4 mb-4">
+        <p class="footer-heading">USEFUL LINKS</p>
+
+        <div class="row">
+          <div class="col-6">
+            <p class="footer-link">Home</p>
+            <p class="footer-link">About Us</p>
+            <p class="footer-link">Contact Us</p>
+          </div>
+
+          <div class="col-6">
+            <p class="footer-link">Shop</p>
+            <p class="footer-link">Track Orders</p>
+            <p class="footer-link">Terms Of Services</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Middle Plant -->
+      <div class="col-md-4 d-flex flex-column align-items-center mb-4">
+        <img src="./images/plant.png" alt="plant">
+      </div>
+
+      <!-- Social links -->
+      <div class="col-md-4 mb-4">
+        <p class="footer-heading">FOLLOW US ON:</p>
+
+        <div class="row">
+          <div class="col-6">
+            <p class="footer-link">Facebook</p>
+            <p class="footer-link">Instagram</p>
+            <p class="footer-link">Pinterest</p>
+          </div>
+
+          <div class="col-6">
+            <p class="footer-link">Youtube</p>
+            <p class="footer-link">Twitter</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Join Us Now Box -->
+    <div class="row my-5">
+      <div class="col-12 join-box py-5 px-4">
+        <div class="row align-items-center">
+
+          <div class="col-md-5 mb-3 mb-md-0">
+            <p class="join-heading">JOIN US NOW</p>
+          </div>
+
+          <div class="col-md-7">
+            <div class="email-box d-flex align-items-center">
+              <input type="email" placeholder="Enter Your Email Address" class="email-input">
+              <span class="send-icon">
+                <i class="bi bi-send"></i>
+              </span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Text -->
+    <div class="row justify-content-between align-items-center pt-3">
+      <div class="col-md-auto text-center text-md-start">
+        <p class="footer-bottom">
+          Copyright © 2025 OPAL STREET COLLECTIVE. All Rights Reserved
+        </p>
+      </div>
+
+      <div class="col-md-auto text-center text-md-end footer-bottom-links">
+        <a href="#">License</a>
+        <a href="#">Privacy Policy</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
+        crossorigin="anonymous"></script>
+
+        <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+        <script src="./js/main.js"></script>
+</body>
+
+</html>
